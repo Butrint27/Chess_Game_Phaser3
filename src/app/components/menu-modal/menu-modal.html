@@ -1,0 +1,18 @@
+@if (EventBus.showMenuModal()) {
+  <div class="modal-backdrop" (click)="closeModal()">
+    <div class="modal-container" (click)="$event.stopPropagation()">
+      <h2 class="modal-title">Game Settings</h2>
+
+      <div class="setting-row">
+        <span>Sound Effect</span>
+        <label class="switch">
+          <input type="checkbox" [checked]="soundEnabled()" (change)="toggleSound()" />
+          <span class="slider"></span>
+        </label>
+      </div>
+    </div>
+  </div>
+}
+
+
+

@@ -1,0 +1,27 @@
+@if (EventBus.showAIModal()) {
+  <div class="overlay" (click)="closeModal()">
+    <div class="modal" (click)="$event.stopPropagation()">
+      <h2 class="modal-title">Select Difficulty</h2>
+      <div class="button-group">
+        <button (click)="selectMode('Easy')">Easy</button>
+        <button (click)="selectMode('Medium')">Medium</button>
+        <button (click)="selectMode('Hard')">Hard</button>
+      </div>
+    </div>
+  </div>
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
